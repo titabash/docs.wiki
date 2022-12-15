@@ -5,6 +5,13 @@
 ## Program
 - Clean Architecture
 
+## Canonical Languages
+- Python
+- TypeScript
+- Dart
+- C#
+- Rust ※In the future
+
 ### Coding Style
 - [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
 - [Shell Style Guide](https://google.github.io/styleguide/shellguide.html)
@@ -12,6 +19,7 @@
 - [JavaScript Style Guide](https://github.com/airbnb/javascript)
 - [Dart Style Guide](https://dart.dev/guides/language/effective-dart/style)
 - [C# Style Guide](https://learn.microsoft.com/ja-jp/dotnet/csharp/fundamentals/coding-style/coding-conventions)
+- [Rust Style Guide](https://github.com/rust-lang/fmt-rfcs/blob/master/guide/guide.md)
 
 ## Infrastructure
 - Docker
@@ -22,3 +30,4 @@
 
 ## DevOps
 - Github Actions
+- SonarQube
