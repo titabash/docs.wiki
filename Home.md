@@ -5,7 +5,7 @@
 ## Program
 - Clean Architecture
 
-## Infrastructure
+## Public Cloud
 - AWS
 - GCP
 
